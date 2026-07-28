@@ -20,7 +20,7 @@ import { Label } from '@/components/ui/label'
       <DialogTrigger as-child>
         <Button variant="outline"> Open Dialog </Button>
       </DialogTrigger>
-      <DialogContent class="sm:max-w-[425px] bg-blue-400">
+      <DialogContent class="sm:max-w-[425px]">
         <DialogHeader>
           <DialogTitle>Edit profile</DialogTitle>
           <DialogDescription>
@@ -37,6 +37,7 @@ import { Label } from '@/components/ui/label'
             <Input id="username-1" name="username" default-value="@peduarte" />
           </div>
         </div>
+
         <DialogFooter>
           <DialogClose as-child>
             <Button variant="outline"> Cancel </Button>
