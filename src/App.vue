@@ -20,7 +20,7 @@ import { Label } from '@/components/ui/label'
       <DialogTrigger as-child>
         <Button variant="outline"> Open Dialog </Button>
       </DialogTrigger>
-      <DialogContent class="sm:max-w-[425px]">
+      <DialogContent class="sm:max-w-[425px] bg-blue-400">
         <DialogHeader>
           <DialogTitle>Edit profile</DialogTitle>
           <DialogDescription>
